@@ -1,7 +1,8 @@
 # Weather Application
 
 A modern and responsive weather application built with React that provides real-time weather information using a Weather API. The application displays current weather conditions, temperature, humidity, wind speed, and weather-specific visuals. It also stores recently searched cities, allowing users to quickly access previous searches.
-
+# See live at
+https://weather-application-9hd7ddgku-nz7.vercel.app/
 
 ## Features
 
